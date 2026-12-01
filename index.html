@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>B-ዕድ · Be'ede</title>
+<meta name="description" content="B-ዕድ (Be'ede) is a house of businesses from Addis Ababa. Its first business, Plaነer, builds planning and project-controls tools and services.">
+<meta property="og:title" content="B-ዕድ · Be'ede">
+<meta property="og:description" content="A house of businesses from Addis Ababa. Home of Plaነer, planning and project controls.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1E1611">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wght@500;700&family=Noto+Serif+Ethiopic:wght@500;700&family=Noto+Sans+Ethiopic:wght@400;600;700&family=Manrope:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: dark "inside the house" bands alternate with light "albumen print" bands; trays hang on a wall. */
+:root{
+  --smoke:#1E1611; --smoke-2:#2A1F18;
+  --albumen:#F1E6D2; --albumen-2:#E6D6BB; --paper:#FBF5EA;
+  --sepia:#8B6A4E; --line:#CDB894; --muted:#6B5642; --muted-d:#BFAE95;
+  --gold:#C9A24A; --maroon:#8E1B21; --mustard:#DB9640; --green:#2E6B3F;
+  --display:"Noto Serif Display","Noto Serif Ethiopic",Georgia,serif;
+  --body:"Manrope","Noto Sans Ethiopic","Segoe UI",system-ui,sans-serif;
+  --mono:"JetBrains Mono","Noto Sans Ethiopic",ui-monospace,Consolas,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--albumen);color:var(--smoke);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.in{max-width:1080px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.band{padding-block:88px}
+.dark{background:var(--smoke);color:var(--albumen)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--sepia);margin:0 0 14px}
+.dark .eyebrow{color:var(--gold)}
+h1,h2,h3{font-family:var(--display);font-weight:700;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.2vw,44px);line-height:1.12;margin-bottom:18px}
+h3{font-size:21px;line-height:1.25}
+p{margin:0 0 14px;max-width:62ch}
+.muted{color:var(--muted)} .dark .muted{color:var(--muted-d)}
+.ge{font-family:"Noto Serif Ethiopic",var(--display)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(30,22,17,.94);backdrop-filter:blur(8px);color:var(--albumen);padding-top:env(safe-area-inset-top,0px)}
+nav .in{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-size:22px;font-weight:700}
+.brand svg{width:34px;height:34px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+nav ul a{text-decoration:none;opacity:.8} nav ul a:hover{opacity:1;color:var(--gold)}
+
+/* hero */
+.hero{padding-block:80px 72px}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:56px;align-items:center}
+.word{font-family:var(--display);font-size:clamp(72px,13vw,148px);line-height:.92;display:flex;align-items:center;gap:.1em;margin:0 0 10px}
+.word .sep{width:.17em;height:.17em;background:var(--gold);transform:rotate(45deg);flex:none}
+.latin{font-family:var(--mono);font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d);margin-bottom:26px}
+.lead{font-size:clamp(19px,2.3vw,23px);line-height:1.5;max-width:30ch;color:#EEE2CB}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:13px 18px;border:1.5px solid var(--albumen);border-radius:2px;transition:background .15s,color .15s}
+.btn.solid{background:var(--gold);border-color:var(--gold);color:var(--smoke)}
+.btn:hover{background:var(--albumen);color:var(--smoke)}
+.btn.ink{border-color:var(--smoke)} .btn.ink:hover{background:var(--smoke);color:var(--albumen)}
+.hero svg.mark{width:100%;height:auto;color:var(--albumen);--roof:var(--smoke-2);--band:var(--gold);--pole:var(--maroon)}
+.strip{display:block;width:100%;height:30px}
+
+/* the house */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px;align-items:center}
+.wall{background:var(--albumen-2);border-radius:4px;padding:34px 16px 26px;display:flex;justify-content:center;gap:clamp(14px,4vw,48px);flex-wrap:wrap}
+.wall figure{margin:0;text-align:center;width:128px}
+.wall .hook{width:1px;height:18px;background:var(--sepia);margin:0 auto}
+.wall svg{width:108px;height:108px;display:block;margin:0 auto 10px}
+.wall figcaption{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase}
+.gloss{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:15px}
+.gloss dt{font-family:"Noto Serif Ethiopic",var(--display);font-size:22px;line-height:1.2;font-weight:700}
+.gloss dd{margin:0;align-self:center}
+
+/* plaነer */
+.planer{background:var(--albumen-2)}
+.ph{display:flex;align-items:center;gap:22px;margin-bottom:22px;flex-wrap:wrap}
+.ph svg{width:96px;height:96px;flex:none}
+.ph .pn{font-family:var(--body);font-weight:700;font-size:clamp(44px,6vw,60px);line-height:1}
+.ph .by{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:30px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.card .k{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--maroon);display:flex;justify-content:space-between;gap:8px}
+.card .k span:last-child{color:var(--muted)}
+.card p{margin:0;font-size:15px}
+.card a.go{margin-top:auto;padding-top:10px;font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--maroon);text-decoration:none;font-weight:600}
+.card a.go:hover{text-decoration:underline}
+.card .soon{margin-top:auto;padding-top:10px;font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.services{margin-top:56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px}
+.svc{list-style:none;margin:0;padding:0}
+.svc li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.svc li:last-child{border-bottom:1px solid var(--line)}
+.svc svg{width:20px;height:20px;margin-top:3px}
+.svc b{display:block}
+.svc span{font-size:15px;color:var(--muted)}
+
+/* founder */
+.founder .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+.facts{list-style:none;margin:0;padding:0;font-size:15px}
+.facts li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;padding:11px 0;border-top:1px solid #3A2C22}
+.facts li span:first-child{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);padding-top:3px}
+
+/* contact */
+.contact{text-align:left}
+.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.links a{display:block;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:18px 20px;transition:border-color .15s,transform .15s}
+.links a:hover{border-color:var(--maroon);transform:translateY(-2px)}
+.links b{display:block;font-size:17px}
+.links span{font-family:var(--mono);font-size:12px;color:var(--muted);word-break:break-all}
+
+footer{background:var(--smoke);color:var(--albumen);padding-block:34px calc(34px + env(safe-area-inset-bottom,0px))}
+footer .in{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+
+@media (max-width:820px){
+  nav ul{display:none}
+  .hero .in,.two,.services,.founder .in{grid-template-columns:minmax(0,1fr);gap:36px}
+  .hero svg.mark{max-width:190px;order:-1}
+  .cards,.links{grid-template-columns:minmax(0,1fr)}
+  .wall{gap:10px;padding-inline:10px}
+  .wall figure{width:90px}
+  .wall svg{width:80px;height:80px}
+  .band{padding-block:60px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="roofclip"><path d="M100 34 L38 124 Q100 136 162 124 Z"/></clipPath>
+    <symbol id="house" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-width="5"/>
+      <path d="M100 34 L38 124 Q100 136 162 124 Z" fill="var(--roof)" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/>
+      <g clip-path="url(#roofclip)" fill="none" stroke="var(--band)" stroke-width="4">
+        <path d="M20 60 Q100 68 180 60"/><path d="M20 78 Q100 87 180 78"/><path d="M20 96 Q100 106 180 96"/><path d="M20 114 Q100 124 180 114"/>
+      </g>
+      <path d="M100 34 L100 26" stroke="currentColor" stroke-width="4"/>
+      <circle cx="100" cy="21" r="6" fill="var(--band)" stroke="currentColor" stroke-width="3"/>
+      <path d="M52 130 L52 168 L148 168 L148 130" fill="none" stroke="currentColor" stroke-width="5"/>
+      <rect x="87" y="138" width="26" height="30" fill="currentColor"/>
+      <line x1="100" y1="142" x2="100" y2="168" stroke="var(--pole)" stroke-width="5"/>
+      <line x1="34" y1="170" x2="166" y2="170" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<nav aria-label="Main">
+  <div class="in">
+    <a class="brand" href="#top" aria-label="B-ዕድ home">
+      <svg viewBox="0 0 200 200" style="color:var(--albumen);--roof:var(--smoke-2);--band:var(--gold);--pole:var(--maroon)"><use href="#house"/></svg>
+      <span>B-<span class="ge">ዕድ</span></span>
+    </a>
+    <ul>
+      <li><a href="#house">The house</a></li>
+      <li><a href="#planer">Plaነer</a></li>
+      <li><a href="#founder">Founder</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="band dark hero" id="top">
+  <div class="in">
+    <div>
+      <p class="eyebrow">A house of businesses · Addis Ababa</p>
+      <h1 class="word" aria-label="B-ዕድ"><span>B</span><span class="sep" aria-hidden="true"></span><span class="ge">ዕድ</span></h1>
+      <div class="latin">Be'ede</div>
+      <p class="lead">One house, many trays on its wall. Every business we start hangs here and grows from the same roots.</p>
+      <div class="ctas">
+        <a class="btn solid" href="#planer">See Plaነer</a>
+        <a class="btn" href="#contact">Work with us</a>
+      </div>
+    </div>
+    <svg class="mark" viewBox="0 0 200 200" role="img" aria-label="The B-ዕድ house mark: a round thatched Gurage house"><use href="#house"/></svg>
+  </div>
+</header>
+<svg class="strip" data-pat="bed" preserveAspectRatio="none" aria-hidden="true"></svg>
+
+<section class="band" id="house">
+  <div class="in two">
+    <div>
+      <p class="eyebrow">The house</p>
+      <h2>Built like the house we grew up in</h2>
+      <p>In an old family photograph there is a round Gurage house with three woven trays hanging on its wall. That picture is the whole idea behind B-ዕድ.</p>
+      <p><b>B-ዕድ is the house.</b> It is the company that holds everything together and is built to last.</p>
+      <p><b>Each business is a tray on its wall.</b> Each has its own colours and its own work, and all of them share the same roots. Plaነer is the first tray. More will follow.</p>
+      <dl class="gloss">
+        <dt>B</dt><dd>The founder's initial.</dd>
+        <dt>ዕድ</dt><dd>Fortune, chance, opportunity. The kind you make yourself.</dd>
+      </dl>
+    </div>
+    <div class="wall" role="img" aria-label="The house wall with three trays: Plaነer and two still to come">
+      <figure><div class="hook"></div><svg viewBox="0 0 200 200" data-tray="planer"></svg><figcaption>Plaነer</figcaption></figure>
+      <figure><div class="hook"></div><svg viewBox="0 0 200 200" data-tray="ghost"></svg><figcaption>Coming</figcaption></figure>
+      <figure><div class="hook"></div><svg viewBox="0 0 200 200" data-tray="ghost"></svg><figcaption>Coming</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band planer" id="planer">
+  <div class="in">
+    <p class="eyebrow">Tray one</p>
+    <div class="ph">
+      <svg viewBox="0 0 200 200" data-tray="planer" role="img" aria-label="Plaነer tray mark"></svg>
+      <div><div class="pn">Plaነer</div><div class="by">a B-ዕድ house · planning &amp; project controls</div></div>
+    </div>
+    <p>Plaነer makes tools and does the planning work behind construction projects: building schedules, tracking progress, and showing where time went when a project runs late. Its mark is a woven tray with a clock at its centre, because planning is time.</p>
+
+    <div class="cards">
+      <article class="card">
+        <div class="k"><span>Web tool</span><span>Live</span></div>
+        <h3>Schedule Comparison Dashboard</h3>
+        <p>Drop in two Primavera P6 .XER files and see what changed between the baseline and the update. It runs in your browser, so no file ever leaves your device.</p>
+        <a class="go" href="https://pla-ner-schedule-comparsion-dashboard.lovable.app/" target="_blank" rel="noopener">Open the dashboard →</a>
+      </article>
+      <article class="card">
+        <div class="k"><span>Web tool</span><span>In development</span></div>
+        <h3>ASCEND</h3>
+        <p>A claims register with XER comparison, extension-of-time tracking, a concurrency check and prolongation cost.</p>
+        <span class="soon">Demo on request</span>
+      </article>
+      <article class="card">
+        <div class="k"><span>Excel add-in</span><span>In use</span></div>
+        <h3>Plaነer for Excel</h3>
+        <p>A ribbon add-in with 16 macros for P6 progress sheets, S-curves and the reports a planner repeats every week.</p>
+        <span class="soon">Available on request</span>
+      </article>
+      <article class="card">
+        <div class="k"><span>VBA framework</span><span>In use</span></div>
+        <h3>P6 Extraction Framework</h3>
+        <p>Pulls activities, relationships and dates out of P6 exports into clean Excel tables, ready for analysis.</p>
+        <span class="soon">Available on request</span>
+      </article>
+    </div>
+
+    <div class="services">
+      <div>
+        <p class="eyebrow">Services</p>
+        <h2>Planning work, done properly</h2>
+        <p class="muted">Remote or on site, for contractors, consultants and owners.</p>
+      </div>
+      <ul class="svc">
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><polygon points="10,2 18,10 10,18 2,10" fill="var(--maroon)"/></svg><div><b>Baseline programmes</b><span>Full CPM schedules in Primavera P6 or MS Project, with logic, calendars and resources.</span></div></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><polygon points="10,2 18,10 10,18 2,10" fill="var(--mustard)"/></svg><div><b>Delay analysis &amp; EoT claims</b><span>Time impact analysis, concurrency and extension-of-time entitlement, written up for submission.</span></div></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><polygon points="10,2 18,10 10,18 2,10" fill="var(--maroon)"/></svg><div><b>Progress updates &amp; reporting</b><span>Weekly and monthly updates, S-curves, trend analysis and look-aheads.</span></div></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><polygon points="10,2 18,10 10,18 2,10" fill="var(--mustard)"/></svg><div><b>Recovery &amp; crashed programmes</b><span>Bringing a late project back to a date the team can actually hit.</span></div></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><polygon points="10,2 18,10 10,18 2,10" fill="var(--maroon)"/></svg><div><b>4D sequencing</b><span>Linking the programme to the model in SYNCHRO so everyone sees the build order.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<svg class="strip" data-pat="tibeb" preserveAspectRatio="none" aria-hidden="true"></svg>
+
+<section class="band dark founder" id="founder">
+  <div class="in">
+    <div>
+      <p class="eyebrow">Founder</p>
+      <h2>Bedemariam Daniel Haile</h2>
+      <p class="muted">A planning engineer from Addis Ababa. He started B-ዕድ to build tools he wished he had on site, and to keep the patterns of home in everything he makes.</p>
+      <div class="ctas"><a class="btn" href="https://bededani22-art.github.io/Portfolio-/" target="_blank" rel="noopener">View portfolio →</a></div>
+    </div>
+    <ul class="facts">
+      <li><span>Role</span><span>Planning Engineer, Ethiopian Engineering Corporation</span></li>
+      <li><span>Study</span><span>BSc Construction Technology &amp; Management, Addis Ababa University</span></li>
+      <li><span>Tools</span><span>Primavera P6, MS Project, SYNCHRO 4D, Revit, Excel VBA, Python</span></li>
+      <li><span>Delay work</span><span>Extension-of-time and force-majeure analysis on stadium, airport and high-rise projects</span></li>
+      <li><span>Based in</span><span>Addis Ababa · works remotely worldwide</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="in">
+    <p class="eyebrow">Contact</p>
+    <h2>Have a programme that needs work?</h2>
+    <p class="muted">Send the project, the deadline and what you need. Every enquiry gets a reply.</p>
+    <div class="links">
+      <a href="https://bededani22-art.github.io/Portfolio-/" target="_blank" rel="noopener"><b>Portfolio</b><span>bededani22-art.github.io/Portfolio-</span></a>
+      <a href="https://pla-ner-schedule-comparsion-dashboard.lovable.app/" target="_blank" rel="noopener"><b>Try a Plaነer tool</b><span>Schedule Comparison Dashboard</span></a>
+      <!-- TODO: replace with the B-ዕድ email once it exists, e.g. beede.house@gmail.com -->
+      <a href="https://bededani22-art.github.io/Portfolio-/" target="_blank" rel="noopener"><b>Get in touch</b><span>Contact details on the portfolio</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="in"><span>Plaነer is a B-ዕድ house</span><span>© 2026 B-ዕድ · Be'ede</span></div>
+</footer>
+
+<script>
+(function(){
+  var C={maroon:'#8E1B21',mustard:'#DB9640',ink:'#1E1611',albumen:'#F1E6D2',paper:'#FBF5EA',green:'#2E6B3F',sepia:'#8B6A4E'};
+  function P(r,a){a=(a-90)*Math.PI/180;return (100+r*Math.cos(a)).toFixed(2)+','+(100+r*Math.sin(a)).toFixed(2);}
+  function tray(o){
+    var s='<circle cx="100" cy="100" r="90" fill="'+o.bg+'" stroke="'+o.line+'" stroke-width="4"'+(o.ghost?' stroke-dasharray="6 6"':'')+'/>',i;
+    if(!o.ghost){for(i=0;i<16;i++){var a=i*22.5;s+='<polygon points="'+P(62,a-9)+' '+P(62,a+9)+' '+P(84,a)+'" fill="'+(i%2?o.b:o.a)+'"/>';}}
+    s+='<circle cx="100" cy="100" r="58" fill="'+o.bg+'" stroke="'+o.line+'" stroke-width="3"'+(o.ghost?' stroke-dasharray="6 6"':'')+'/>';
+    if(o.ghost){s+='<path d="M100 86 V114 M86 100 H114" stroke="'+o.line+'" stroke-width="4"/>';}
+    else{for(i=0;i<12;i++){var p1=P(36,i*30).split(','),p2=P(48,i*30).split(',');s+='<line x1="'+p1[0]+'" y1="'+p1[1]+'" x2="'+p2[0]+'" y2="'+p2[1]+'" stroke="'+o.line+'" stroke-width="2.5"/>';}
+      s+='<circle cx="100" cy="100" r="11" fill="'+o.a+'"/><circle cx="100" cy="100" r="4" fill="'+o.b+'"/>';}
+    return s;
+  }
+  var T={planer:{bg:C.albumen,line:C.ink,a:C.maroon,b:C.mustard},ghost:{bg:'transparent',line:C.sepia,ghost:true}};
+  document.querySelectorAll('[data-tray]').forEach(function(el){el.innerHTML=tray(T[el.getAttribute('data-tray')]);});
+
+  function strip(kind){
+    var W=1200,H=30,s='',x;
+    if(kind==='bed'){
+      s='<rect width="'+W+'" height="'+H+'" fill="'+C.ink+'"/>';
+      for(x=0;x<W;x+=30){s+='<rect x="'+(x+2)+'" y="2" width="26" height="26" fill="none" stroke="'+C.albumen+'" stroke-width="1.5"/><line x1="'+(x+2)+'" y1="2" x2="'+(x+28)+'" y2="28" stroke="'+C.albumen+'" stroke-width="1"/><line x1="'+(x+28)+'" y1="2" x2="'+(x+2)+'" y2="28" stroke="'+C.albumen+'" stroke-width="1"/><polygon points="'+(x+15)+',7 '+(x+23)+',15 '+(x+15)+',23 '+(x+7)+',15" fill="'+C.albumen+'"/>';}
+    } else if(kind==='tibeb'){
+      s='<rect width="'+W+'" height="'+H+'" fill="'+C.paper+'"/><rect width="'+W+'" height="4" fill="'+C.green+'"/><rect y="26" width="'+W+'" height="4" fill="'+C.green+'"/>';
+      for(x=15;x<W;x+=30){s+='<polygon points="'+x+',8 '+(x+7)+',15 '+x+',22 '+(x-7)+',15" fill="'+C.mustard+'" stroke="'+C.maroon+'" stroke-width="1.5"/>';}
+    }
+    return s;
+  }
+  document.querySelectorAll('[data-pat]').forEach(function(el){el.setAttribute('viewBox','0 0 1200 30');el.innerHTML=strip(el.getAttribute('data-pat'));});
+})();
+</script>
+</body>
+</html>
